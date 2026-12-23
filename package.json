@@ -1,0 +1,23 @@
+{
+  "name": "url-shortener-ts",
+  "version": "1.0.0",
+  "description": "URL shortener: random unguessable codes with collision retry, Postgres as the source of truth, Redis read cache with negative caching, click counts batched through Redis.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^5.12.10",
+    "ioredis": "^6.2.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
